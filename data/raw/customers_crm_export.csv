@@ -1,0 +1,285 @@
+customer_id,full_name,email,phone,city,state,signup_channel,preferred_language,signup_date,date_of_birth,loyalty_tier
+ C0001 ,Christina Snyder,christina.snyder661@mail.com,06241229714,Delhi,Delhi,App,Telugu,2026-01-24,03/11/1973,N/A
+cust-2,Mike Zimmerman,mike.zimmerman128@outlook.com,+918809689175,Delhi,Delhi,Call Center,Tamil,06.05.2025,21-Jan-1991,bRONZE
+3,Steven Booth,steven.booth108@outlook.com,+918553741520,Bengaluru,Karnataka,Call Center,English,08/01/2024,1962-08-31,N/A
+CUST_00004,Daniel Gibbs,daniel.gibbs698@gmail.com,08320334787,Ahmedabad,Gujarat,wEB,English,2025-08-02,1952-10-01,Platinum
+C0005,Yolanda Allen,yolanda.allen963@outlook.com,8307739967 / 9156094825,Delhi,Delhi,Referral,Telugu,15-Mar-2025,06-May-1962,Silver
+cust-6,Christopher Peters,christopher.peters833@yahoo.com,+917902336996,Bengaluru,Karnataka,REFERRAL,Kannada,2025-06-12,1980-07-17,Platinum
+7,Jean Petty,jean.petty822@yahoo.com,0014514709145x686,Pune,Maharashtra,Web,Kannada,2024-12-02,1979-03-24,Platinum
+cust-8,Matthew Shepard,matthew.shepard80@gmail.com,(348)253-4208x2006,DELHI,Delhi,Referral,Hindi,2026-04-06,1968-10-07,Silver
+CUST_00009,Matthew Owens,matthew.owens205@outlook.com,7993509980 / 6071230585,Delhi,Delhi,CALL CENTER,Tamil,2024-03-01,2008-04-01,Platinum
+cust-10,Matthew  Choi,matthew.choi898@yahoo.com,+919783528164,Hyderabad,Telangana,n/a,Telugu,2024-01-04,2004-01-03,Bronze
+CUST00011,Joshua Avila,joshua.avila18@mail.com,+918551145396,Delhi,Delhi,Web,Hindi,2024-06-23,1990-03-14,silver
+CUST00012,Cynthia  Spencer,cynthia.spencer456@mail.com,910.313.3161x78024,Chennai,Tamil Nadu,App,Tamil,2024-11-20,2000-06-11,Silver
+C0013,Katrina Brooks   ,katrina.brooks940@gmail.com,+1-862-277-8796x9910,Bengaluru,Karnataka,Web,Kannada,2024-10-04,1996-12-23,Silver
+14,Kimberly Hampton,kimberly.hampton823@mail.com,08497672725,Ahmedabad,Gujarat,wEB,Telugu,2023-12-17T00:00:00,1999-11-02,Silver
+CUST_00015,John Randall,john.randall329@outlook.com,(891)2254567x979,Hyderabad,Telangana,App,Kannada,2024/10/23,2001/05/28,Bronze
+CUST00016,aNTHONY vARGAS,anthony.vargas987@yahoo.com,06279090223,Kolkata,West Bengal,Referral,Tamil,28.04.2025,2028-08-18,BRONZE
+CUST00017,Timothy Vega,timothy.vega628@gmail.com,09026162215,hYDERABAD,Telangana,aPP,Hindi,2025-02-17,2006-02-22,Bronze
+C0018,Melissa Burnett,melissa.burnett386@yahoo.com,07123776579,Ahmedabad,Gujarat,CALL CENTER,Hindi,2023-09-12,1973-12-30T00:00:00,Gold
+C0019,Eric Miranda,eric.miranda607@mail.com,7915955293 / 9833610914,Pune,Maharashtra,Web,Kannada,2025-09-15,1987/06/17,NULL
+CUST_00020,beth mitchell,beth.mitchell204@yahoo.com,8005276525 / 7896655415,Hyderabad,Telangana,App,None,14.04.2025,1988-10-19,Platinum
+21,Michael Reed,michael.reed294@outlook.com,+919112792059,Bengaluru,Karnataka,Web,Kannada,2026-02-08,1963-08-19,SILVER
+C0022,Suzanne Stephens,unknown,8968225274 / 6378656642,Kochi,Kerala,Referral,Tamil,2023-09-14,2002-08-31,Silver
+CUST_00023,Curtis Dean,curtis.dean301@yahoo.com,+919254765902,Ahmedabad,Gujarat,Web,Tamil,"June 11, 2026",1952-01-25,Gold
+cust-24,Kimberly Lee,kimberly.lee400@yahoo.com,001-707-544-2754x5593,Ahmedabad,Gujarat,APP,Hindi,2025-07-12,1961-03-10,Silver
+25,mARY tHOMPSON,mary.thompson193@mail.com,+918833809958,Pune,Maharashtra,wEB,Kannada,2024-01-06,2001-05-26,Gold
+CUST_00026, Kathleen Lloyd ,kathleen.lloyd238@outlook.com,+917906847693,Mumbai,Maharashtra,App,Telugu,"June 26, 2024",1960-06-11,pLATINUM
+CUST00027,Jacob Valenzuela,jacob.valenzuela402@gmail.com,08326176630,Bengaluru,kARNATAKA,Call Center,,2026-06-05,1966-06-11,Silver
+C0028,Christina Bowman,christina.bowman947@outlook.com,(753)755-4596,pUNE,MAHARASHTRA,App,Telugu,2025-03-27,NULL,Bronze
+CUST_00029,Sara Kelley,sara.kelley690@yahoo.com,001-487-346-7635x3428,Chennai,Tamil Nadu,REFERRAL,Hindi,2026-04-08,N/A,  
+CUST00030,Christine Freeman,christine.freeman817@yahoo.com,09296901316,N/A,Gujarat,Web,Kannada,2023-10-10,1961-04-17,Gold
+CUST_00031,Mario Liu,mario.liu916@gmail.com,7907563889 / 8436735498,Hyderabad,Telangana,Web,unknown,2024-05-16,2001-05-09,pLATINUM
+C0032,aMANDA mILLER,amanda.miller69@gmail.com,+918972382774,bengaluru,kARNATAKA,cALL cENTER,Kannada,2024-09-25,"April 19, 1989",Silver
+cust-33, Scott Bell ,scott.bell546@outlook.com,7432707893 / 9203319682,Kolkata,West Bengal,REFERRAL,  ,  ,1978-01-22,Platinum
+CUST_00034,Javier Clark,javier.clark296@yahoo.com,8219142125,Pune,Maharashtra,App,Kannada,2024-06-20,1972/08/17,Platinum
+35,David Barton,david.barton604@yahoo.com,+917412397010,Mumbai,Maharashtra,Referral,English,2026-03-19,1962/03/06,SILVER
+36,danielle garza,danielle.garza719@gmail.com,06366191930,Kolkata,West Bengal,Call Center,Telugu,2023-10-19,1990-04-10,Silver
+cust-37,Michelle Vargas,michelle.vargas542@yahoo.com,2093917765,cHENNAI,Tamil Nadu,App,Tamil,2026-08-07,1956-03-17,gold
+CUST_00038,Janet Vincent,janet.vincent378@outlook.com,7525530522x225,Chennai,tamil nadu,App,unknown,"August 02, 2026",null,Bronze
+CUST00039,Lee Price,lee.price176@outlook.com,9650390286 / 6001275154,ahmedabad,Gujarat,Web,English,2024-09-10,,Bronze
+C0040,Javier Pruitt,javier.pruitt364@gmail.com,0019663297473x969,mumbai,Maharashtra,Web,English,2025-02-19,-,Silver
+41,Cassandra Guerra,cassandra.guerra165@mail.com,06832616736,Kochi,Kerala,App,Telugu,2026-08-25,"December 09, 1970",Gold
+42,Ashley Bradley,ashley.bradley289@outlook.com,7781177182 / 7381829622,Kolkata,West Bengal,N/A,Telugu,2024-07-01,2000-03-01,Silver
+CUST00043,Hannah Powell,hannah.powell737@outlook.com,+918599176067,Jaipur,Rajasthan,Call Center,Hindi,16/02/2025,1970-09-03,Silver
+CUST00044,Linda Mckinney,linda.mckinney70@gmail.com,3026237637x71588,pUNE,Maharashtra,Web,English,2023-11-24,1965-05-30T00:00:00,SILVER
+cust-45,Amber Pratt,amber.pratt372@gmail.com,+919314374009,Pune,Maharashtra,Web,Telugu,2024-09-17,1986-04-26,Silver
+cust-46,Timothy  Sanders,timothy.sanders823@outlook.com,+919907184818,Chennai,Tamil Nadu,Call Center,Tamil,2026-03-11T00:00:00,2028-01-03,Silver
+CUST00047,Brooke Henry,brooke.henry490@outlook.com,7293633658 / 6987984953,Kochi,kERALA,WEB,Telugu,2026-03-13,1989-03-06,BRONZE
+CUST00048,Wayne Perry,wayne.perry680@yahoo.com,9217272455 / 9573973591,Ahmedabad,Gujarat,N/A,Hindi,2025-11-20,1969-01-17,Silver
+CUST00049,Connor Harris,connor.harris152@mail.com,325-807-6565x21243,Chennai,tAMIL nADU,Call Center,Telugu,2026-05-01,01/15/1953,Bronze
+CUST_00050,Travis Cox,travis.cox307@gmail.com,7052332288 / 6543427525,Kolkata,West Bengal,Web,English,2024-05-09,  ,Platinum
+CUST_00051,Cody Ayala,cody.ayala534@gmail.com,08064991053,Hyderabad,Telangana,??,English,"February 22, 2026",2004/02/19,Bronze
+C0052,LINDA HILL,linda.hill998@outlook.com,06902533542,Ahmedabad,Gujarat,Call Center,Tamil,2024-10-05,2004-01-29,Bronze
+cust-53,Jennifer Collins,jennifer.collins770@gmail.com,+918136951492,Ahmedabad,Gujarat,App,English,2026-02-18,1980-05-19,Bronze
+54,James Fernandez,james.fernandez21@outlook.com,+1-795-283-4382x59406,Chennai,Tamil Nadu,Web,Kannada,2026-08-01,1972-09-26,N/A
+55,Tiffany Santiago,tiffany.santiago2@yahoo.com,+917819763479,Bengaluru,kARNATAKA,Call Center,Hindi,2026/05/05,1957-05-04,Silver
+CUST00056,Kristie Johnson,kristie.johnson273@yahoo.com,6779481705 / 6070208464,Hyderabad,Telangana,Web,Telugu,2025/07/28,1986-10-02,Platinum
+CUST_00057,  Danielle Hamilton,danielle.hamilton612@mail.com,001-993-361-3775x45343,Bengaluru,Karnataka,-,Hindi,2025-01-11,1968-07-07,Platinum
+CUST00058,Tamara Tapia,tamara.tapia211@outlook.com,438.873.2961,Kolkata,West Bengal,Referral,Kannada,2025/07/15,30.01.1995,None
+CUST_00059,Ricardo Hall,ricardo.hall870@gmail.com,0019706481609x62008,MUMBAI,Maharashtra,Web,English,2026-06-18,1952-08-05,Platinum
+CUST_00060,Janet Hernandez,janet.hernandez362@gmail.com,+1-890-457-7757x7060,ahmedabad,Gujarat,App,NULL,N/A,1992-12-03,  
+CUST00061,Anthony Ward,anthony.ward991@outlook.com,+917521017845,Bengaluru,Karnataka,App,English,2023-11-23,1995-08-26T00:00:00,Platinum
+62,Melinda Clayton,melinda.clayton214@yahoo.com,09418953215,Bengaluru,kARNATAKA,Call Center,English,30.06.2026,1977-10-04,Silver
+CUST00063,Drew Kennedy,N/A,9468691873 / 8623906904,Kolkata,West Bengal,web,Kannada,2025-04-14T00:00:00,29.11.1970,Gold
+C0064, Rhonda Reed ,rhonda.reed930@gmail.com,+916915553924,Kolkata,WEST BENGAL,Call Center,Kannada,2025-10-01,1970-02-02T00:00:00,Silver
+C0065,Erika White,erika.white236@outlook.com,7859261975,Pune,Maharashtra,app,None,2024-04-03,1990-12-13,Silver
+C0066,Tony Hudson,tony.hudson242@yahoo.com,+918921802358,dELHI,DELHI,web,Telugu,2025-08-08,2005-07-07,Silver
+67,Tracy Warren,tracy.warren62@gmail.com,06005969639,Hyderabad,Telangana,Call Center,Tamil,2025-07-30,2003-09-09,Silver
+CUST_00068,Breanna Hall,breanna.hall287@gmail.com,6227125889 / 7358072567,mUMBAI,Maharashtra,Web,Telugu,04/26/2024,2002-03-21,Gold
+CUST_00069,Alexis Lopez,alexis.lopez692@gmail.com,??,bENGALURU,Karnataka,null,-,2026-06-02,1993-01-10,Platinum
+70,Amanda Morris,amanda.morris141@mail.com,07667921083,KOCHI,Kerala,App,Kannada,01-Jun-2026,1980/01/29,Silver
+CUST_00071,Alison Ramirez,alison.ramirez396@outlook.com,09375333365,Kochi,Kerala,App,None,2024-10-01,1987-07-15,Bronze
+cust-72,Ian Rojas,ian.rojas934@outlook.com,8855693620 / 6191027790,Pune,Maharashtra,wEB,Telugu,2023-10-01,2006-08-03,Bronze
+CUST00073,Justin Martinez,justin.martinez798@yahoo.com,8980773704 / 6189891146,Kolkata,West Bengal,Call Center,N/A,15.05.2026,1968-08-17T00:00:00,Gold
+C0074,Jessica Hill,jessica.hill782@mail.com,  ,bENGALURU,Karnataka,Web,Hindi,2025-07-21,n/a,Silver
+CUST_00075,George Perry,george.perry39@gmail.com,+917838413091,Delhi,Delhi,Call Center,Hindi,2024-05-04,1982-09-28T00:00:00,gOLD
+CUST_00076,Lori Nelson,lori.nelson871@outlook.com,881-472-8614x254,Pune,Maharashtra,referral,English,2024-05-07,1996-05-29,Bronze
+CUST_00077,Amy Gomez,amy.gomez521@yahoo.com,0013046829687,Chennai,Tamil Nadu,cALL cENTER,Tamil,2023-09-26T00:00:00,1992-03-08,Platinum
+cust-78,Stephanie Martinez,stephanie.martinez424@yahoo.com,+18603458945x996,Bengaluru,kARNATAKA,null,Kannada,2024-07-04,04-Mar-1998,Bronze
+  CUST_00079,unknown,melanie.johnson820@gmail.com,2272811600x44807,Ahmedabad,Gujarat,Call Center,Kannada,2025-07-06,1980-05-27,Silver
+cust-80,Wendy Sanford,,08303477835,Bengaluru,Karnataka,Referral,Telugu,2026-07-10,N/A,bronze
+cust-81,Andrea Guerra,andrea.guerra8@gmail.com,09757450960,Delhi,Delhi,Referral,Telugu,29/01/2025,2001-05-24,Gold
+C0082,JAMES HARRIS,james.harris652@yahoo.com,+16704663945x895,Bengaluru,Karnataka,App,Telugu,2025-05-08,1982-09-20,Platinum
+CUST_00083,Sarah Barnes,sarah.barnes739@outlook.com,+919953907930,aHMEDABAD,Gujarat,App,Hindi,2026-07-27,1964-04-25,Silver
+CUST_00084,Tyler Garcia,tyler.garcia232@gmail.com,0016425746233x036,ahmedabad,Gujarat,Referral,Tamil,2026-06-16,08/13/1999,Silver
+CUST_00085,Robert Jordan,robert.jordan273@mail.com,09290961626,Delhi,Delhi,,Tamil,2024-10-05,06/16/1995,NULL
+CUST_00086,mIRANDA tURNER,miranda.turner359@gmail.com,06633483092,unknown,Rajasthan,Web,Telugu,2026-01-17,1985-07-30,Bronze
+C0087, Michael Costa ,michael.costa145@yahoo.com,5733922229,Ahmedabad,Gujarat,cALL cENTER,Tamil,2023-10-25,1992-04-03,unknown
+88,savannah mills,savannah.mills476@yahoo.com,(326)617-0031x69308,Chennai,Tamil Nadu,App,Tamil,"March 30, 2025",06/03/1984,Gold
+CUST00089,David King,david.king354@gmail.com,07254313722,Kochi,Kerala,app,unknown,2026-01-05,1959/03/23,gOLD
+90,aMANDA gREEN,amanda.green17@gmail.com,+917649056396,Chennai,Tamil Nadu,Referral,English,"August 24, 2026",1956-03-19,Gold
+cust-91,William Parker,william.parker270@yahoo.com,+916872670591,Chennai,Tamil Nadu,Referral,Telugu,-,2006/01/07,platinum
+92,Anthony Lee,anthony.lee193@gmail.com,+916588490290,Jaipur,Rajasthan,Web,-,2024-11-05,1991-10-22,Silver
+cust-93,Gregory Mcpherson,gregory.mcpherson522@yahoo.com,9589192559 / 7853072947,Mumbai,Maharashtra,Referral,Hindi,03-Oct-2025,1968-06-16,Gold
+CUST_00094,  Thomas Jackson,thomas.jackson963@yahoo.com,+916348357965,null,Delhi,App,Hindi,2025-08-14,1959-04-01,null
+cust-95,Cody Hawkins,cody.hawkins301@gmail.com,-,Hyderabad,Telangana,Referral,Hindi,2024-05-25,1969-09-30,-
+CUST00096,Allison Garcia,allison.garcia611@yahoo.com,667-816-6432x5916,Hyderabad,Telangana,referral,Hindi,"June 21, 2026",1991-01-10,sILVER
+97,Aaron Lee DDS,aaron.dds240@mail.com,4699387915,Bengaluru,kARNATAKA,Referral,N/A,11/02/2025,1985-07-15,Platinum
+C0098,dr. david wade md,dr..md339@mail.com,0018264345357,Chennai,Tamil Nadu,app,??,"April 23, 2025",n/a,Gold
+99,Jason Pugh,jason.pugh470@yahoo.com,09131888047,Mumbai,Maharashtra,App,null,2023-11-29,25/11/1963,Silver
+cust-100,Kristy Freeman,kristy.freeman28@yahoo.com,(240)2055544,Hyderabad,Telangana,cALL cENTER,Telugu,2026-05-28,1966-01-27,Silver
+cust-101,James Peters,james.peters583@outlook.com,+918540228145,Delhi,Delhi,Call Center,Kannada,2025-10-18,N/A,Gold
+CUST00102,Melissa Wiley,melissa.wiley479@gmail.com,+916283313325,AHMEDABAD,Gujarat,CALL CENTER,Hindi,2025-01-13,1978-03-28,Silver
+CUST_00103,rACHEL  mORGAN,rachel.morgan600@outlook.com,06682334828,Bengaluru,Karnataka,Call Center,Telugu,2023-09-10,2026-12-19,Bronze
+CUST_00104,Cheryl Gonzalez,cheryl.gonzalez781@yahoo.com,06370558111,Delhi,dELHI,web,Telugu,2026-01-13,2026-09-14,Silver
+105,unknown,dakota.mccarty181@mail.com,454.566.8514x04179,Ahmedabad,Gujarat,Referral,English,2024-08-06,1989-09-29,Platinum
+CUST_00106,Charles Jones,charles.jones606@yahoo.com,5484870584,Hyderabad,Telangana,APP,,2024-05-31,1968-03-17,SILVER
+CUST00107,Erika Benson,erika.benson237@outlook.com,6336247922 / 6462984499,Jaipur,Rajasthan,referral,,29.11.2025,2010-02-11,Silver
+cust-108,Natalie Mitchell,natalie.mitchell407@yahoo.com,+1-267-429-2899x40518,Hyderabad,Telangana,Web,English,29.11.2025,1983-04-11,Gold
+C0109   ,Nicolas House,nicolas.house401@yahoo.com,3148278007,MUMBAI,Maharashtra,WEB,Kannada,"February 08, 2025",2002-03-01,bronze
+CUST00110,jEREMY rOWE,jeremy.rowe258@mail.com,+916302136378,Jaipur,Rajasthan,App,-,2026-07-28,2004-08-10,Silver
+C0111,Isabella  Moran,isabella.moran819@mail.com,+916186158420,Ahmedabad,Gujarat,N/A,N/A,2023/11/06,1961-09-29,Gold
+CUST00112,David Silva,david.silva510@mail.com,7925635098 / 7508143847,Kolkata,West Bengal,App,English,08/03/2026,1972-04-27,Silver
+C0113,Melissa Gray,melissa.gray107@outlook.com,+917133414174,??,delhi,WEB,Hindi,2026-05-22,02/08/1987,Bronze
+CUST00114,Amy Peterson,amy.peterson860 at gmail.com,7063997498 / 7794901623,CHENNAI,Tamil Nadu,web,Tamil,2025-01-19,2001-05-16,platinum
+CUST_00115,Alice Hernandez,alice.hernandez684@gmail.com,+919847642201,Pune,Maharashtra,web,Tamil,2023-12-08,04/11/2000,Platinum
+CUST00116,Mary Evans,mary.evans997@yahoo.com,+1-733-795-1456x6709,Jaipur,Rajasthan,App,Hindi,2025-01-15,1958-08-10,Silver
+cust-117,Antonio Black,antonio.black311@gmail.com,07882512946,Kolkata,west bengal,cALL cENTER,Kannada,2025-04-13,  ,NULL
+cust-118,Randy Anderson,randy.anderson866@mail.com,9924150071 / 7295597332,pUNE,Maharashtra,App,n/a,2025-04-05T00:00:00,15-Sep-1978,Platinum
+cust-119,-,austin.pruitt71@gmail.com,N/A,Hyderabad,Telangana,Call Center,English,2024-10-02,1966-12-19,  
+CUST00120,Sara Jones,sara.jones264@gmail.com,8752456167,Bengaluru,KARNATAKA,Web,Telugu,2025-02-16,2008-01-21,Platinum
+121,Jennifer Wong,jennifer.wong57@yahoo.com,+919341842196,Jaipur,Rajasthan,N/A,Tamil,2024-03-21,1992-12-16,Gold
+cust-122   ,,jordan.ortiz705@gmail.com,(527)448-0248,KOLKATA,West Bengal,Call Center,Telugu,2025-09-04,2010-02-02,Gold
+123,Brooke Daniel MD,brooke.md491@mail.com,+916342367642,Delhi,Delhi,Web,English,2024-10-19,2010-08-17,N/A
+C0124,Cheryl Baker,cheryl.baker800@mail.com,+19927782728x17157,Delhi,Delhi,App,Kannada,2024-05-04,1996/05/23,Platinum
+CUST00125,Tom Rojas,tom.rojas711@outlook.com,07716448688,Bengaluru,Karnataka,Web,Tamil,2024/07/27,1978-06-10,Platinum
+CUST_00126,John Collins,john.collins32@yahoo.com,6955763166 / 7116017785,Kochi,Kerala,Call Center,Kannada,2025-01-22,None,Platinum
+CUST_00127,Denise Cox,denise.cox176@yahoo.com,831.304.2132x73440,Bengaluru,karnataka,REFERRAL,Kannada,2025-11-15,N/A,Bronze
+C0128,Sharon Butler,sharon.butler289@mail.com,+916035447013,Pune,Maharashtra,Referral,Hindi,2026-04-03,1958-10-21,Bronze
+CUST_00129,Kevin Young,kevin.young87@mail.com,6490063085 / 6694587926,Mumbai,Maharashtra,App,English,01.09.2025,1982-03-06,NULL
+  130,Courtney Vega,courtney.vega493@yahoo.com,6932221261 / 8527114457,Mumbai,Maharashtra,web,Telugu,2026-04-04T00:00:00,2006-08-22,  
+  C0131,Jessica Melton,jessica.melton333@outlook.com,09831112371,Chennai,Tamil Nadu,Web,Tamil,2026-07-23,2008-04-26,Silver
+132,Yolanda Allison,yolanda.allison961@gmail.com,+918995806194,Mumbai,Maharashtra,APP,English,13.09.2025,1995-05-24,Platinum
+CUST00133,Aimee Davis,aimee.davis910@outlook.com,+16306301332x5907,Chennai,Tamil Nadu,rEFERRAL,Hindi,2024-09-03,2000-03-04,bronze
+CUST_00134,Laura Riggs,laura.riggs860@yahoo.com,888-396-6109x3066,Pune,Maharashtra,REFERRAL,Telugu,2026-02-01,2004-10-30,pLATINUM
+C0135,Shelley Evans,shelley.evans307@outlook.com,313.762.2318x127,Jaipur,Rajasthan,Referral,Telugu,2024-07-05T00:00:00,"August 10, 1963",sILVER
+CUST00136,Tyler Fisher,tyler.fisher536@yahoo.com,6106029078,Pune,Maharashtra,App,Tamil,2023-12-27,04/30/1964,Gold
+137,Paula Irwin,paula.irwin115@outlook.com,07715237180,Mumbai,Maharashtra,App,None,2023-09-12,1993-09-03T00:00:00,Silver
+CUST00138,mAURICE dRAKE,maurice.drake939@gmail.com,9935013127,Bengaluru,Karnataka,Call Center,Kannada,2025-02-28,2006-01-06,Bronze
+CUST00139,Stephanie Mcintosh,??,664.644.8672x46166,Kochi,Kerala,App,Kannada,2026-08-28,1966-02-02T00:00:00,Platinum
+cust-140,Scott Osborn,scott.osborn854@yahoo.com,5418551716,Chennai,Tamil Nadu,App,Kannada,2025-07-29,1999-07-17,Platinum
+CUST00141,Brooke Gibson,brooke.gibson68@gmail.com,8441890664 / 6590973608,Mumbai,Maharashtra,Call Center,Tamil,01.09.2024,1962-01-04,unknown
+142,Mary Robinson,-,9997825319 / 6873727193,Kolkata,West Bengal,Referral,Hindi,2025/02/03,1991-09-25,SILVER
+cust-143,Michael Salazar,michael.salazar843@mail.com,+917122753154,Pune,Maharashtra,,Hindi,2025/08/31,1975-11-28,Platinum
+CUST00144,Annette Ayala,annette.ayala436@mail.com,8284180949 / 9752718536,HYDERABAD,Telangana,REFERRAL,n/a,2025-06-25,1998-09-18,Silver
+145,Cathy Cervantes,cathy.cervantes704@outlook.com,NULL,Hyderabad,Telangana,App,Tamil,2025/05/04,1993-05-10,Platinum
+CUST_00146,??,anthony.wilkerson456@yahoo.com,5909735575,Ahmedabad,Gujarat,Referral,English,2026-03-30,1965-01-08,SILVER
+ cust-147 ,  ,julian.meyer803@outlook.com,505-712-0278,Jaipur,Rajasthan,App,English,2024-03-20T00:00:00,1980-02-09,Bronze
+C0148,Natasha Parker DDS,natasha.dds801@outlook.com,4559105362,Kochi,Kerala,Call Center,NULL,2026-01-21,1999-09-28,Platinum
+CUST_00149,Traci Mejia,traci.mejia254@yahoo.com,+918947176151,chennai,Tamil Nadu,Call Center,  ,2024/02/18,1978-09-11,Silver
+C0150,Matthew Scott,matthew.scott345@gmail.com,4072150815x059,Jaipur,Rajasthan,Referral,Tamil,2026-05-28,2006/12/20,N/A
+CUST_00151,Sandra Griffin,sandra.griffin863@yahoo.com,(731)3396018,Pune,Maharashtra,Web,English,2023-10-07,1982-08-05,Gold
+CUST_00152,Erica  Wilson,erica.wilson183@mail.com,+1-920-226-6722,Ahmedabad,Gujarat,Referral,Tamil,01-Nov-2025,02-Apr-1991,silver
+CUST_00153,Jerry Blankenship,jerry.blankenship398@mail.com,5049798244,mumbai,Maharashtra,referral,None,2024-07-25,05/28/2027,Silver
+  CUST00154,Amber Cohen,amber.cohen664@gmail.com,06766568496,Ahmedabad,Gujarat,App,NULL,2025-09-09T00:00:00,21/05/2027,Silver
+cust-155,Tim Davila,tim.davila695@outlook.com,n/a,Jaipur,Rajasthan,Web,Tamil,2025-06-09,2004-11-12,n/a
+CUST_00156,Sarah Turner,sarah.turner476@yahoo.com,8164197543x418,Kolkata,West Bengal,App,unknown,08.10.2023,1967-01-06,Bronze
+CUST00157,Charles Rogers,charles.rogers720@outlook.com,+918074418902,Ahmedabad,gujarat,Call Center,Telugu,2026-06-08,1956-09-05,PLATINUM
+C0158,jESSICA hALL,jessica.hall880@outlook.com,(699)475-2302x9740,Chennai,Tamil Nadu,APP,  ,2025-11-11,1960-10-31,Bronze
+C0159,madison espinoza   ,madison.espinoza181@yahoo.com,09244028685,Chennai,Tamil Nadu,wEB,English,2025-10-04,09/20/1961,Bronze
+cust-160,James Reyes,james.reyes135@gmail.com,08327318300,Kochi,Kerala,Call Center,Telugu,2025-08-07,1991-06-06,Silver
+161,Jennifer Simpson,jennifer.simpson871@yahoo.com,+919777096504,Delhi,Delhi,n/a,Hindi,2023-11-19,1964-12-06T00:00:00,Platinum
+CUST00162,Billy Orozco,billy.orozco818@mail.com,7074070643,Hyderabad,Telangana,null,Hindi,19.03.2026,1952-08-21,GOLD
+cust-163,Joshua Smith,joshua.smith291@gmail.com,09397810999,CHENNAI,Tamil Nadu,Call Center,English,2026-04-27,,-
+C0164,rOBERT kENNEDY,robert.kennedy22@yahoo.com,+917863139691,Pune,Maharashtra,Web,Kannada,2025-03-26,1967-12-13,Platinum
+165,Joseph Fletcher IV,joseph.iv501@outlook.com,06091801667,Pune,Maharashtra,Web,Kannada,"October 17, 2024",1969-01-20,Platinum
+CUST00166   ,Jessica Lamb,jessica.lamb835@outlook.com,+1-716-642-0963,Hyderabad,Telangana,Web,Telugu,2025-03-23,1979-06-02,platinum
+167,Jack Khan,jack.khan693@outlook.com,+918481076333,n/a,Delhi,Web,Tamil,"March 22, 2024",1980-01-28,Gold
+CUST_00168,Natalie Peters,natalie.peters806@gmail.com,9853306818 / 7740601002,Delhi,Delhi,Referral,Kannada,2025-09-24,1952-08-04,Bronze
+CUST_00169, Sarah Carroll ,sarah.carroll866@mail.com,+917853959591,  ,Maharashtra,Web,English,2023-10-10,1998/11/24,Gold
+CUST00170,Rebecca Rasmussen,rebecca.rasmussen507@yahoo.com,+1-574-548-2969x395,Mumbai,Maharashtra,Call Center,null,07.05.2025,1952-12-25,Bronze
+cust-171,Jeffrey Baxter,jeffrey.baxter613@gmail.com,0015313494189x295,Bengaluru,Karnataka,referral,Telugu,2025-01-11,1964-10-28,silver
+cust-172,John Ramirez,john.ramirez96@yahoo.com,+918118347927,Pune,Maharashtra,Referral,Hindi,03-Jan-2025,1993-12-14,Silver
+CUST_00173,Deborah Moore,deborah.moore981@outlook.com,+916472905760,Mumbai,Maharashtra,App,Telugu,2024/08/26,,Silver
+174,Samuel Johnson,samuel.johnson457@mail.com,+916645135235,Hyderabad,TELANGANA,rEFERRAL,Hindi,2025-11-07,1973-11-12,pLATINUM
+CUST_00175,-,erin.anderson448@yahoo.com,8144646007 / 9970574823,Pune,Maharashtra,Web,English,2024-10-06,n/a,Bronze
+cust-176,Scott Nelson,scott.nelson666@mail.com,(609)520-4704x64006,Jaipur,Rajasthan,app,Telugu,2025-06-03,1956-03-26,Bronze
+C0177,Thomas Martinez,thomas.martinez405@mail.com,6458192472,pune,Maharashtra,rEFERRAL,English,07.07.2026,2001-05-25,Gold
+178,Cheryl Carter,cheryl.carter25@outlook.com,06901157541,pune,Maharashtra,APP,Telugu,2024-11-14,  ,Gold
+cust-179,Joseph Armstrong,joseph.armstrong973@yahoo.com,0012922185433x75602,Bengaluru,Karnataka,Call Center,Telugu,2025-01-31,1966-12-28,Platinum
+C0180,ALEXIS KRUEGER,alexis.krueger154@gmail.com,06247822291,Jaipur,Rajasthan,App,  ,2024-03-06,1972-11-23,Gold
+CUST_00181,Megan Mullen,megan.mullen175@gmail.com,08790018626,Mumbai,MAHARASHTRA,Web,Tamil,"July 29, 2025",-,SILVER
+C0182,Anthony Smith,anthony.smith870@outlook.com,+918612995816,Hyderabad,Telangana,Call Center,Kannada,2025-02-14,1966-11-09,Platinum
+CUST00183,Brooke Smith,None,06788949484,Kochi,Kerala,App,English,2023-10-16,1961-10-30,Silver
+C0184,Christine Mcdonald,christine.mcdonald184@yahoo.com,08588520874,Kochi,Kerala,App,Tamil,01/23/2025,2002-08-08,Gold
+CUST00185,Angel Gibson,angel.gibson258@mail.com,6933375030 / 7059799763,n/a,Karnataka,wEB,English,2026-01-31T00:00:00,1980-11-16,Gold
+cust-186,Katie Pitts,katie.pitts732@gmail.com,+919282737981,Mumbai,Maharashtra,Referral,Tamil,20-Oct-2025,1959-10-21,Platinum
+CUST_00187,Christian Lee,christian.lee439@yahoo.com,n/a,Chennai,Tamil Nadu,Web,Hindi,2024-09-20,2010-06-22T00:00:00,  
+CUST_00188,Tyrone Reid,tyrone.reid620@outlook.com,(764)5169499,AHMEDABAD,Gujarat,Referral,Kannada,-,09/25/1953,n/a
+CUST_00189,Holly Butler,holly.butler755@yahoo.com,06020077493,Ahmedabad,gujarat,Call Center,Tamil,08/23/2024,2004-10-18,Bronze
+CUST00190,Nancy Riley,nancy.riley782@outlook.com,770.545.0417,Pune,Maharashtra,Referral,English,2026-04-21,1969-06-30,null
+C0191,Thomas Ramos,thomas.ramos590@gmail.com,06910324822,Delhi,Delhi,Call Center,Kannada,2025-05-19,1982-01-23,platinum
+CUST00192, Zachary Foster ,zachary.foster178@mail.com,08848074654,Pune,Maharashtra,App,Tamil,2024-03-02,1955-08-01,Gold
+193,Kenneth Richardson,kenneth.richardson659@gmail.com,07392471952,Kolkata,West Bengal,App,Hindi,2025-11-04,1963-08-30,Gold
+cust-194,Paul Alvarado,paul.alvarado836@outlook.com,(257)389-4062,Hyderabad,Telangana,Referral,Tamil,2026-06-26,1981-03-19,Platinum
+195,Lori Shields,lori.shields589@yahoo.com,7978762607 / 6591626662,hyderabad,Telangana,aPP,Hindi,2024-11-15,1994-06-05,Silver
+C0196,Michelle Jacobs,michelle.jacobs941@mail.com,n/a,Chennai,Tamil Nadu,web,Tamil,01/02/2024,1984-12-23T00:00:00,Gold
+cust-197,Jeffrey Sheppard,jeffrey.sheppard646@yahoo.com,513-567-6934,Jaipur,Rajasthan,Web,Hindi,2025-12-29,1951-12-05,Bronze
+cust-198,n/a,sandra.walker490@yahoo.com,6116472791 / 7728932373,Bengaluru,Karnataka,Web,Tamil,03/19/2025,1990-03-07,BRONZE
+CUST00199,Mr. Travis Jones,mr..jones825@mail.com,001-442-873-7714x671,JAIPUR,Rajasthan,App,Hindi,2026-07-05,1966-03-04,Platinum
+cust-200,christina baker,christina.baker370@outlook.com,+918610397071,BENGALURU,KARNATAKA,Referral,Kannada,null,31/08/2007,Gold
+cust-201,Joseph Dixon,joseph.dixon542@yahoo.com,null,Ahmedabad,Gujarat,cALL cENTER,Telugu,2025-01-26,1953-03-01,bRONZE
+cust-202,Luis Garrison,luis.garrison338@yahoo.com,(368)5033970x5931,Delhi,delhi,call center,Hindi,2025-09-25,1996-06-09,Silver
+C0203,  Mr. Gary Diaz,mr..diaz982 at gmail.com,+916709133070,Delhi,Delhi,App,Kannada,2025-04-18,11.12.1986,Silver
+CUST00204,Kelly Mcneil,kelly.mcneil496@mail.com,(630)671-3571,Delhi,Delhi,Call Center,Telugu,01/08/2026,1956-06-23,Silver
+C0205,Olivia Norman,olivia.norman813@outlook.com,6944234326 / 6516132708,Pune,Maharashtra,Call Center,Telugu,2026-09-03,1958-01-18,Bronze
+C0206,David Hardy,david.hardy865@outlook.com,09840825302,Chennai,Tamil Nadu,Call Center,English,2024-05-26,1999-10-02,Platinum
+CUST00207,N/A,james.zimmerman598@gmail.com,0019232964363x2469,Kolkata,West Bengal,Call Center,Kannada,2026-02-19,1989/09/17,PLATINUM
+208,Justin Raymond,justin.raymond647@gmail.com,6243224741 / 8558521773,Jaipur,Rajasthan,wEB,Tamil,2026-06-01,1958-05-04,Gold
+CUST00209,Gary Yates,unknown,8341318165 / 9014692734,Pune,Maharashtra,Call Center,Telugu,29-Apr-2024,2010-05-09,Platinum
+CUST00210,Bryan Carpenter,bryan.carpenter357@outlook.com,+918347209641,Pune,Maharashtra,N/A,Kannada,2025-10-16,1974-01-28,  
+CUST00211,William Davis,william.davis198@yahoo.com,8559381680 / 9566086189,KOLKATA,West Bengal,Referral,Telugu,2026-08-30,1970-06-26,Gold
+212,Amber Rhodes,amber.rhodes957@gmail.com,07162677021,Bengaluru,Karnataka,App,Tamil,2024-03-11,"July 11, 1957",Platinum
+cust-213,LUIS WILSON,luis.wilson717 at outlook.com,9535358060 / 8099840171,Delhi,Delhi,App,Tamil,2024-06-10,1977-10-22,Gold
+214,Fernando Shah,fernando.shah165@gmail.com,+917946364639,Jaipur,rajasthan,referral,Tamil,2023-11-22,1966-12-19,Gold
+CUST00215,Michael Lopez,michael.lopez508@gmail.com,+918276025413,Mumbai,Maharashtra,wEB,??,2024-06-11,null,n/a
+cust-216,sAMUEL gOODWIN,samuel.goodwin243@gmail.com,08421662545,Mumbai,Maharashtra,web,Hindi,??,2004-05-06,Silver
+cust-217,Christopher Turner,,(231)7094765,DELHI,Delhi,web,Hindi,15.01.2026,1964-08-01,Bronze
+CUST00218,Katelyn Robinson,katelyn.robinson489@mail.com,6625082189 / 6332433437,Kolkata,West Bengal,Web,English,10/22/2023,1981-01-15,Silver
+CUST_00219,Melissa Price,-,+917921998712,Kochi,Kerala,Call Center,Tamil,2024-03-22T00:00:00,1979-03-12,Silver
+220,  Margaret Mcgee,margaret.mcgee223@outlook.com,07696751051,delhi,Delhi,Referral,Telugu,24.02.2026,1962-02-11T00:00:00,Silver
+cust-221,Michael Rios,michael.rios713@outlook.com,9295524604 / 9668417547,Jaipur,Rajasthan,App,null,2023-12-17,1962-12-26,Bronze
+C0222,Martha Page,martha.page736@yahoo.com,(975)2272381,Ahmedabad,Gujarat,Referral,Kannada,02.10.2023,2009-12-22,Bronze
+C0223,WENDY MOORE,wendy.moore329 at yahoo.com,6901878063 / 7457407841,bengaluru,Karnataka,Web,Telugu,2025-11-26,null,Bronze
+CUST_00224,Ian Wiley,ian.wiley558@gmail.com,06556850947,Hyderabad,Telangana,rEFERRAL,Tamil,2025/09/05,1962-09-30,Platinum
+CUST00225,Michelle Mitchell,michelle.mitchell45@yahoo.com,6290585570 / 6708189010,unknown,Maharashtra,None,Kannada,2025-01-28,null,Bronze
+C0226,Michele Richmond,michele.richmond386@outlook.com,(853)3756859x767,Kochi,Kerala,rEFERRAL,Kannada,11-Feb-2025,2003-01-11,Platinum
+CUST_00227,Rebecca Lam,rebecca.lam738@mail.com,+917737895789,mumbai,Maharashtra,Web,N/A,2025/05/22,15/11/1990,Platinum
+CUST00228,Anthony Chandler,anthony.chandler911@mail.com,06896515817,Chennai,Tamil Nadu,Web,Tamil,2025-12-03,-,Gold
+C0229,Corey Palmer,corey.palmer750@outlook.com,,Chennai,Tamil Nadu,Web,unknown,2026-02-20,1983-06-19,Bronze
+C0230,Debra Gonzalez,debra.gonzalez299@outlook.com,8744276451 / 7723140584,Ahmedabad,Gujarat,CALL CENTER,Kannada,2024-02-18,12.11.1985,PLATINUM
+cust-231,Samuel Hartman,samuel.hartman909@outlook.com,0018634371063x38652,Hyderabad,telangana,Web,Telugu,2024-08-06T00:00:00,1994-06-10,Bronze
+  CUST00232,Corey Mathis,corey.mathis479@yahoo.com,+919282525936,Ahmedabad,Gujarat,App,Tamil,2026-07-31,1984-04-08,Bronze
+cust-233,Tina Wagner,N/A,+1-696-401-3790x5164,HYDERABAD,Telangana,cALL cENTER,Kannada,2025-01-24,1991-07-09T00:00:00,Gold
+CUST00234,Jonathan Cox,unknown,+916176734322,Kochi,kerala,n/a,Telugu,"December 22, 2024",1982-08-13,Silver
+235,Karina Brown,karina.brown508@yahoo.com,+917267379082,Kolkata,West Bengal,Web,Telugu,2023-11-23T00:00:00,26/07/1969,pLATINUM
+CUST00236,Andre Hall,andre.hall112@mail.com,+916628494952,Chennai,Tamil Nadu,Referral,Kannada,2024-10-27,1969-08-08,Silver
+cust-237,Brett Vargas,brett.vargas521@gmail.com,09098655957,Pune,Maharashtra,referral,English,2026-07-08,1990-09-05,Platinum
+CUST_00238,Beth Martinez,beth.martinez714@outlook.com,(628)3850680,Hyderabad,Telangana,Web,Tamil,2026-09-07,2000-01-07,Platinum
+239,Gary Jacobs,gary.jacobs723@yahoo.com,+917148209264,Hyderabad,Telangana,web,Kannada,2026-04-11,1991-12-01,sILVER
+C0240,  Eric Lewis,eric.lewis897@gmail.com,8428503382 / 8509356042,kolkata,WEST BENGAL,wEB,Hindi,2023-10-19,1998-01-20,Bronze
+ CUST_00241 ,CRAIG BURTON,N/A,8324359370 / 7220878946,Bengaluru,Karnataka,Call Center,Tamil,2026-05-31,2006-03-17,Gold
+CUST00242,Nicholas Mcintosh   ,nicholas.mcintosh454@mail.com,07402834520,Chennai,Tamil Nadu,Referral,Kannada,2024-06-07,1968-11-06,Bronze
+243,Gabriel Pierce,gabriel.pierce159@yahoo.com,09978343635,Kochi,Kerala,Call Center,Hindi,2023-10-07,1985/01/08,Silver
+C0244,Frances Rodriguez,frances.rodriguez551@outlook.com,+916408485209,Hyderabad,TELANGANA,CALL CENTER,Tamil,2024-07-23,1996-10-14,gOLD
+CUST_00245,Heather Obrien,heather.obrien562@mail.com,6145971079 / 7775702052,Mumbai,Maharashtra,cALL cENTER,Telugu,2026/05/04,1975-10-02,Bronze
+C0246,David Wilson   ,david.wilson967@gmail.com,8939546742 / 6999414624,Hyderabad,Telangana,Referral,Telugu,2026-07-08,2008-12-22,Silver
+CUST_00247,Randy Gonzalez,randy.gonzalez444@mail.com,9802287716 / 6228608564,Delhi,Delhi,Call Center,Kannada,2024-04-07,13-Nov-1989,Bronze
+C0248,brandi weber,brandi.weber30@gmail.com,06859467182,Ahmedabad,Gujarat,app,Hindi,18-Jan-2024,1999-04-19,Silver
+cust-249,Michael Davis,michael.davis577@outlook.com,701-337-6335x550,Kolkata,West Bengal,Referral,English,2025-11-10,NULL,Silver
+250,DANIEL GOMEZ,daniel.gomez611@yahoo.com,06467480795,Delhi,Delhi,Web,Telugu,2024-01-24,12/05/1987,Bronze
+251,Peter Davenport,peter.davenport512@gmail.com,+919824182290,Bengaluru,Karnataka,Referral,Kannada,2024-03-26,"October 15, 2006",Silver
+C0252,John Glenn,john.glenn381@yahoo.com,+17666662657x043,Chennai,Tamil Nadu,Referral,English,2024/12/14,2002-06-16,Silver
+cust-253,Kim Weiss,kim.weiss919@outlook.com,+918379818244,Chennai,Tamil Nadu,Referral,Hindi,05.01.2024,1983-10-10,bronze
+CUST_00254,Emma Shah,emma.shah215@outlook.com,(666)2902095,kOLKATA,West Bengal,App,NULL,2026-07-02,1977-12-09T00:00:00,Silver
+cust-255,Christopher Diaz,christopher.diaz72@outlook.com,9864516346,jaipur,Rajasthan,NULL,Telugu,07-Sep-2024,2026-11-10,Silver
+256,Allen Smith Jr.,allen.jr.837@gmail.com,8743607422 / 9811478327,Ahmedabad,Gujarat,Web,English,2026-01-11,1985-09-08,Platinum
+CUST_00257,Sheila Richardson,sheila.richardson719@yahoo.com,+17826352220x1559,Bengaluru,kARNATAKA,App,n/a,2025-03-17,1969-09-13,Gold
+258,Julie Allen,julie.allen372@mail.com,8018963294 / 9750431676,Mumbai,Maharashtra,APP,Kannada,2023-12-22,NULL,Bronze
+CUST00259,Tina Sheppard,tina.sheppard773@yahoo.com,267.547.0566,Chennai,Tamil Nadu,Call Center,English,2024-06-04,-,Gold
+CUST_00260,Maria Ortiz,maria.ortiz18@yahoo.com,+917841505898,KOLKATA,wEST bENGAL,Call Center,Kannada,2026-02-27,1970-06-28,Platinum
+3115,Christophe Turner,,(231)7094765,DELHI,Delhi,web,Hindi,15.01.2026,1964-08-01,Bronze
+CUST_05120,Gregor Mcpherson,gregory.mcpherson522@yahoo.com,9589192559 / 7853072947,Mumbai,Maharashtra,Referral,Hindi,03-Oct-2025,1968-06-16,Gold
+CUST07440,Christophe Peters,christopher.peters833@yahoo.com,+917902336996,Bengaluru,Karnataka,REFERRAL,Kannada,2025-06-12,1980-07-17,Platinum
+C7970,Alexi Lopez,alexis.lopez692@gmail.com,??,bENGALURU,Karnataka,null,-,2026-06-02,1993-01-10,Platinum
+2631,Cynthi Spencer,cynthia.spencer456@mail.com,910.313.3161x78024,Chennai,Tamil Nadu,App,Tamil,2024-11-20,2000-06-11,Silver
+C2458,Melind Clayton,melinda.clayton214@yahoo.com,09418953215,Bengaluru,kARNATAKA,Call Center,English,30.06.2026,1977-10-04,Silver
+CUST_05933,Meliss Price,-,+917921998712,Kochi,Kerala,Call Center,Tamil,2024-03-22T00:00:00,1979-03-12,Silver
+CUST03970,rOBER kENNEDY,robert.kennedy22@yahoo.com,+917863139691,Pune,Maharashtra,Web,Kannada,2025-03-26,1967-12-13,Platinum
+cust-4644,Brook Daniel MD,brooke.md491@mail.com,+916342367642,Delhi,Delhi,Web,English,2024-10-19,2010-08-17,N/A
+5821,aNTHON vARGAS,anthony.vargas987@yahoo.com,06279090223,Kolkata,West Bengal,Referral,Tamil,28.04.2025,2028-08-18,BRONZE
+cust-2589,Tom Rojas,tom.rojas711@outlook.com,07716448688,Bengaluru,Karnataka,Web,Tamil,2024/07/27,1978-06-10,Platinum
+6225,Tyle Fisher,tyler.fisher536@yahoo.com,6106029078,Pune,Maharashtra,App,Tamil,2023-12-27,04/30/1964,Gold
+CUST08732,Willia Davis,william.davis198@yahoo.com,8559381680 / 9566086189,KOLKATA,West Bengal,Referral,Telugu,2026-08-30,1970-06-26,Gold
+CUST_07573,Alle Smith Jr.,allen.jr.837@gmail.com,8743607422 / 9811478327,Ahmedabad,Gujarat,Web,English,2026-01-11,1985-09-08,Platinum
+cust-45,Amber Pratt,amber.pratt372@gmail.com,+919314374009,Pune,Maharashtra,Web,Telugu,2024-09-17,1986-04-26,Silver
+CUST_00104,Cheryl Gonzalez,cheryl.gonzalez781@yahoo.com,06370558111,Delhi,dELHI,web,Telugu,2026-01-13,2026-09-14,Silver
+C0028,Christina Bowman,christina.bowman947@outlook.com,(753)755-4596,pUNE,MAHARASHTRA,App,Telugu,2025-03-27,NULL,Bronze
+C0074,Jessica Hill,jessica.hill782@mail.com,  ,bENGALURU,Karnataka,Web,Hindi,2025-07-21,n/a,Silver
+C0019,Eric Miranda,eric.miranda607@mail.com,7915955293 / 9833610914,Pune,Maharashtra,Web,Kannada,2025-09-15,1987/06/17,NULL
+cust-221,Michael Rios,michael.rios713@outlook.com,9295524604 / 9668417547,Jaipur,Rajasthan,App,null,2023-12-17,1962-12-26,Bronze
+CUST00011,Joshua Avila,joshua.avila18@mail.com,+918551145396,Delhi,Delhi,Web,Hindi,2024-06-23,1990-03-14,silver
+CUST_00156,Sarah Turner,sarah.turner476@yahoo.com,8164197543x418,Kolkata,West Bengal,App,unknown,08.10.2023,1967-01-06,Bronze
+cust-95,Cody Hawkins,cody.hawkins301@gmail.com,-,Hyderabad,Telangana,Referral,Hindi,2024-05-25,1969-09-30,-
+CUST00225,Michelle Mitchell,michelle.mitchell45@yahoo.com,6290585570 / 6708189010,unknown,Maharashtra,None,Kannada,2025-01-28,null,Bronze

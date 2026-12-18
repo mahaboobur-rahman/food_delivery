@@ -1,0 +1,984 @@
+[
+  {
+    "restaurant_id": "REST0001",
+    "name": "Pierce-Benjamin Eatery",
+    "cuisine_type": "Continental",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "rating": 3.0,
+    "is_active": true,
+    "opened_date": "09/20/2018",
+    "phone": "001-788-369-3048x168"
+  },
+  {
+    "restaurant_id": "2",
+    "name": "Baker-Fritz Diner",
+    "cuisine_types": [
+      "Desserts"
+    ],
+    "location": {
+      "address": "181 Harris Wall",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": null
+    },
+    "rating": 3.8,
+    "is_active": true,
+    "opened_date": "2018-08-22",
+    "contact": {
+      "phone": "897-455-7483x9909",
+      "email": "contact@palmer.org"
+    }
+  },
+  {
+    "restaurant_id": "R-3",
+    "name": "COOPER, HARRIS AND THOMAS CAFE",
+    "cuisine_type": "SOUTH INDIAN",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "rating": "5.0",
+    "is_active": 1,
+    "opened_date": "2025-11-02",
+    "phone": "291-321-5783x16453"
+  },
+  {
+    "restaurant_id": "R-4",
+    "name": "Howard-Vargas Eatery",
+    "cuisine_types": [
+      "Biryani",
+      "Biryani"
+    ],
+    "location": {
+      "address": "4803 Adam Fields",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "geo": {
+        "lat": 14.7337,
+        "lng": 81.8817
+      }
+    },
+    "rating": 1.2,
+    "is_active": true,
+    "opened_date": "2025-08-02",
+    "contact": null
+  },
+  {
+    "restaurant_id": "R-5",
+    "name": "Jones-Salas Restaurant",
+    "cuisine_types": [
+      "Italian"
+    ],
+    "location": {
+      "address": "08877 Melissa Mill Suite 430",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "geo": {
+        "lat": 11.8771,
+        "lng": 83.3809
+      }
+    },
+    "rating": "4.1",
+    "is_active": true,
+    "opened_date": "2023-03-28",
+    "contact": {
+      "phone": "3484755002",
+      "email": "contact@french-olson.com"
+    }
+  },
+  {
+    "restaurant_id": "R-6",
+    "name": "WARD, HOOVER AND LAWRENCE RESTAURANT",
+    "cuisine_type": "Continental",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "rating": 2.7,
+    "is_active": true,
+    "opened_date": "22-Apr-2024",
+    "phone": "+1-583-226-3432x2099"
+  },
+  {
+    "restaurant_id": "R-7",
+    "name": "diaz, green and johnson kitchen",
+    "cuisine_types": [
+      "North Indian"
+    ],
+    "location": {
+      "address": "2156 Foley Mountain",
+      "city": "Kochi",
+      "state": "Kerala",
+      "geo": null
+    },
+    "rating": 4.2,
+    "is_active": "true",
+    "opened_date": "2018-09-11",
+    "contact": {
+      "phone": "001-237-365-4641x320",
+      "email": "contact@adams-smith.com"
+    }
+  },
+  {
+    "restaurant_id": "R-8",
+    "name": "White, Elliott and Deleon Eatery",
+    "cuisine_types": [
+      "Fast Food"
+    ],
+    "location": {
+      "address": "50764 Valerie Manors Apt. 438",
+      "city": "Delhi",
+      "state": "Delhi",
+      "geo": {
+        "lat": 11.8607,
+        "lng": 73.6727
+      }
+    },
+    "rating": 3.1,
+    "is_active": "false",
+    "opened_date": "2022-07-13",
+    "contact": {
+      "phone": "001-969-809-9513",
+      "email": "contact@fowler.com"
+    }
+  },
+  {
+    "restaurant_id": "9",
+    "name": "Young, Horton and Velez Diner",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "69353 Wiggins Crest Apt. 823",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "geo": {
+        "lat": 19.6147,
+        "lng": 79.8822
+      }
+    },
+    "rating": 3.0,
+    "is_active": "true",
+    "opened_date": "2017-07-14",
+    "contact": {
+      "phone": "(402)827-7946x45206",
+      "email": "contact@key.com"
+    }
+  },
+  {
+    "restaurant_id": "10",
+    "name": "Cabrera Inc Eatery",
+    "cuisine_types": [
+      "Bakery"
+    ],
+    "location": {
+      "address": "64418 Gordon Expressway Apt. 263",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 17.667,
+        "lng": 79.8803
+      }
+    },
+    "rating": "2.1",
+    "is_active": false,
+    "opened_date": "2021-03-25",
+    "contact": {
+      "phone": "(410)631-5927",
+      "email": "contact@johns.com"
+    }
+  },
+  {
+    "restaurant_id": "11",
+    "name": "Lindsey LLC Cafe",
+    "cuisine_types": [
+      "Desserts",
+      "Fast Food"
+    ],
+    "location": {
+      "address": "917 Joanna Route Suite 230",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "geo": null
+    },
+    "rating": 1.1,
+    "is_active": "false",
+    "opened_date": "2020-09-22",
+    "contact": {
+      "phone": "+1-664-808-3959",
+      "email": "contact@strickland.com"
+    }
+  },
+  {
+    "restaurant_id": "R-12",
+    "name": "Medina-Porter Eatery",
+    "cuisine_types": [
+      "Desserts"
+    ],
+    "location": {
+      "address": "62710 Leonard Estates Apt. 092",
+      "city": "Delhi",
+      "state": "Delhi",
+      "geo": {
+        "lat": 22.0563,
+        "lng": 79.6385
+      }
+    },
+    "rating": 2.4,
+    "is_active": false,
+    "opened_date": "02/01/2022",
+    "contact": {
+      "phone": "(794)300-8421",
+      "email": "contact@dominguez-sloan.com"
+    }
+  },
+  {
+    "restaurant_id": "R-13",
+    "name": "Brock-Ross Restaurant",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "734 Mitchell Path Apt. 514",
+      "city": "Delhi",
+      "state": "Delhi",
+      "geo": {
+        "lat": 19.2549,
+        "lng": 83.0674
+      }
+    },
+    "rating": 1.2,
+    "is_active": false,
+    "opened_date": "03.12.2022",
+    "contact": {
+      "phone": "425.910.1331x0548",
+      "email": "contact@thompson.com"
+    }
+  },
+  {
+    "restaurant_id": "14",
+    "name": "Pena, Davenport and Walter Diner",
+    "cuisine_types": [
+      "Fast Food"
+    ],
+    "location": {
+      "address": "21313 Green Hills",
+      "city": "PUNE",
+      "state": "Maharashtra",
+      "geo": {
+        "lat": 10.5687,
+        "lng": 78.5447
+      }
+    },
+    "rating": 4.0,
+    "is_active": "N",
+    "opened_date": "2022-05-21",
+    "contact": {
+      "phone": "(516)808-3891",
+      "email": "contact@carrillo.com"
+    }
+  },
+  {
+    "restaurant_id": "15",
+    "name": "Moore-Griffin Restaurant",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "216 Mary Street",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "geo": null
+    },
+    "rating": 3.0,
+    "is_active": 0,
+    "opened_date": "18-Aug-2021",
+    "contact": {
+      "phone": "+1-622-933-8313x542",
+      "email": "contact@charles.com"
+    }
+  },
+  {
+    "restaurant_id": "16",
+    "name": "Quinn-Rose Eatery",
+    "cuisine_types": [
+      "North Indian",
+      "North Indian"
+    ],
+    "location": {
+      "address": "141 Alvarez Mountains Apt. 423",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 25.245,
+        "lng": 87.1721
+      }
+    },
+    "rating": 2.7,
+    "is_active": 1,
+    "opened_date": "2022-07-25",
+    "contact": {
+      "phone": "+1-620-607-4232",
+      "email": "contact@elliott.com"
+    }
+  },
+  {
+    "restaurant_id": "R-17",
+    "name": "Payne Ltd Kitchen",
+    "cuisine_types": [
+      "Street Food"
+    ],
+    "location": {
+      "address": "80496 Samantha Estate Apt. 798",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "geo": {
+        "lat": 11.1911,
+        "lng": 78.4072
+      }
+    },
+    "rating": "3.0",
+    "is_active": "false",
+    "opened_date": "2022-03-21",
+    "contact": {
+      "phone": "+1-305-294-6680x511",
+      "email": "contact@figueroa.biz"
+    }
+  },
+  {
+    "restaurant_id": "18",
+    "name": "TAYLOR, ROBINSON AND OROZCO RESTAURANT",
+    "cuisine_types": [
+      "Bakery"
+    ],
+    "location": {
+      "address": "9060 Tanner Crescent Suite 587",
+      "city": "Delhi",
+      "state": "Delhi",
+      "geo": {
+        "lat": 13.3943,
+        "lng": 76.3793
+      }
+    },
+    "rating": "4.9",
+    "is_active": 1,
+    "opened_date": "2022-08-24",
+    "contact": {
+      "phone": "(653)294-9012x584",
+      "email": "contact@dunn.info"
+    }
+  },
+  {
+    "restaurant_id": "19",
+    "name": "Cooper-Rodriguez Eatery",
+    "cuisine_types": [
+      "Continental"
+    ],
+    "location": {
+      "address": "4339 Cheryl Mount Suite 285",
+      "city": "Kochi",
+      "state": "Kerala",
+      "geo": {
+        "lat": 11.754,
+        "lng": 82.4978
+      }
+    },
+    "rating": 1.6,
+    "is_active": "N",
+    "opened_date": "2017-08-25",
+    "contact": {
+      "phone": "760.966.9705",
+      "email": "contact@avery.net"
+    }
+  },
+  {
+    "restaurant_id": "REST0020",
+    "name": "Cooke-Welch Eatery",
+    "cuisine_types": [
+      "Bakery",
+      "South Indian"
+    ],
+    "location": {
+      "address": "50872 Schwartz Lakes",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "geo": null
+    },
+    "rating": 2.4,
+    "is_active": false,
+    "opened_date": "31.01.2020",
+    "contact": {
+      "phone": "454.604.6536x9923",
+      "email": "contact@obrien.biz"
+    }
+  },
+  {
+    "restaurant_id": "21",
+    "name": "Buck LLC Eatery",
+    "cuisine_types": [
+      "Desserts"
+    ],
+    "location": {
+      "address": "0232 May Viaduct",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 17.1278,
+        "lng": 82.9524
+      }
+    },
+    "rating": 1.8,
+    "is_active": "N",
+    "opened_date": "2026-06-25",
+    "contact": {
+      "phone": "(838)943-1167x94329",
+      "email": "contact@nelson.com"
+    }
+  },
+  {
+    "restaurant_id": "22",
+    "name": "Robinson, Miller and Parks Restaurant",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "07591 Davis Burgs",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "geo": {
+        "lat": 13.2077,
+        "lng": 86.9509
+      }
+    },
+    "rating": 4.2,
+    "is_active": 0,
+    "opened_date": "2017-09-08",
+    "contact": {
+      "phone": "639-523-2058x56443",
+      "email": "contact@powers.com"
+    }
+  },
+  {
+    "restaurant_id": "23",
+    "name": "Key, Garcia and Murray Cafe",
+    "cuisine_type": "DESSERTS",
+    "city": "KOCHI",
+    "state": "Kerala",
+    "rating": 1.7,
+    "is_active": 1,
+    "opened_date": "2017-10-05",
+    "phone": "(698)780-8345"
+  },
+  {
+    "restaurant_id": "24",
+    "name": "Fleming, Sanders and Hernandez Kitchen",
+    "cuisine_types": [
+      "South Indian"
+    ],
+    "location": {
+      "address": "979 Pacheco Plaza",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "geo": {
+        "lat": 22.8684,
+        "lng": 85.6436
+      }
+    },
+    "rating": 1.8,
+    "is_active": true,
+    "opened_date": "2026-02-03",
+    "contact": {
+      "phone": "592.377.7607x025",
+      "email": "contact@harris.org"
+    }
+  },
+  {
+    "name": "Blanchard, Mcconnell and Peterson Restaurant",
+    "cuisine_type": "Continental",
+    "city": "Ahmedabad",
+    "rating": 4.5,
+    "is_active": 1,
+    "phone": "+1-249-380-0386x7921"
+  },
+  {
+    "restaurant_id": "REST0026",
+    "name": "Wright LLC Eatery",
+    "cuisine_types": [
+      "Bakery"
+    ],
+    "location": {
+      "address": "490 Rebecca Ridges",
+      "city": "cHENNAI",
+      "state": "Tamil Nadu",
+      "geo": null
+    },
+    "rating": "1.4",
+    "is_active": "Y",
+    "opened_date": "26/08/2020",
+    "contact": {
+      "phone": "270.718.7974",
+      "email": "contact@knight-smith.biz"
+    }
+  },
+  {
+    "restaurant_id": "REST0027",
+    "name": "Beasley-Stone Diner",
+    "cuisine_types": [
+      "Street Food",
+      "Biryani"
+    ],
+    "location": {
+      "address": "6914 Randy Plaza Suite 891",
+      "city": "Kochi",
+      "state": "Kerala",
+      "geo": {
+        "lat": 13.5877,
+        "lng": 73.2023
+      }
+    },
+    "rating": 3.8,
+    "is_active": "N",
+    "opened_date": "01-Apr-2021",
+    "contact": {
+      "phone": "347-637-7177x51859",
+      "email": "contact@lawson.com"
+    }
+  },
+  {
+    "restaurant_id": "28",
+    "name": "King, Ayers and Miller Kitchen",
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "location": {
+      "address": "2186 Fry Plains",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "geo": {
+        "lat": 20.0341,
+        "lng": 87.4345
+      }
+    },
+    "rating": 1.5,
+    "is_active": 1,
+    "opened_date": "2022-07-02",
+    "contact": {
+      "phone": "782.228.0752",
+      "email": "contact@maldonado.com"
+    }
+  },
+  {
+    "restaurant_id": "29",
+    "name": "garcia and sons kitchen",
+    "cuisine_type": "cHINESE",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "rating": 4.5,
+    "is_active": false,
+    "opened_date": "2020-08-29",
+    "phone": "375.598.6018x4744"
+  },
+  {
+    "restaurant_id": "R-30",
+    "name": "Gilmore, Drake and Patterson Diner",
+    "cuisine_types": [
+      "Desserts"
+    ],
+    "location": {
+      "address": "895 Paul Alley Suite 232",
+      "city": "hYDERABAD",
+      "state": "Telangana",
+      "geo": null
+    },
+    "rating": 2.7,
+    "is_active": "Y",
+    "opened_date": "2017-02-26",
+    "contact": {
+      "phone": "001-263-224-7635x599",
+      "email": "contact@brown-jacobs.info"
+    }
+  },
+  {
+    "restaurant_id": "REST0031",
+    "name": "hARRIS, mEYER AND gREER eATERY",
+    "cuisine_types": [
+      "Fast Food"
+    ],
+    "location": {
+      "address": "52568 Alvarez Ramp",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "geo": null
+    },
+    "rating": 1.8,
+    "is_active": 0,
+    "opened_date": "2023-10-31",
+    "contact": null
+  },
+  {
+    "restaurant_id": "32",
+    "name": "Smith Inc Restaurant",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "127 David Track Suite 513",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 20.3572,
+        "lng": 79.6268
+      }
+    },
+    "rating": 1.0,
+    "is_active": 1,
+    "opened_date": "23.03.2019",
+    "contact": {
+      "phone": "+1-684-379-2974x17716",
+      "email": "contact@holmes.com"
+    }
+  },
+  {
+    "restaurant_id": "33",
+    "name": "Shepherd PLC Diner",
+    "cuisine_types": [
+      "Italian"
+    ],
+    "location": {
+      "address": "2254 Soto Fort Apt. 558",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 25.9894,
+        "lng": 75.8433
+      }
+    },
+    "rating": 4.8,
+    "is_active": "true",
+    "opened_date": "2023-12-26",
+    "contact": {
+      "phone": "564-444-5365x29340",
+      "email": "contact@brewer.info"
+    }
+  },
+  {
+    "restaurant_id": "34",
+    "name": "Willis Inc Kitchen",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "13467 Derek Islands",
+      "city": "mUMBAI",
+      "state": "Maharashtra",
+      "geo": {
+        "lat": 23.3427,
+        "lng": 85.9385
+      }
+    },
+    "rating": 4.5,
+    "is_active": "N",
+    "opened_date": "2016-10-27",
+    "contact": null
+  },
+  {
+    "restaurant_id": "REST0035",
+    "name": "Berry-Fletcher Restaurant",
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "location": {
+      "address": "230 Pena Extensions",
+      "city": "Delhi",
+      "state": "Delhi",
+      "geo": {
+        "lat": 8.9233,
+        "lng": 77.7514
+      }
+    },
+    "rating": 2.5,
+    "is_active": "N",
+    "opened_date": "2020-11-14",
+    "contact": {
+      "phone": "(429)240-1512x92371",
+      "email": "contact@barnett.com"
+    }
+  },
+  {
+    "restaurant_id": "36",
+    "name": "Walker Inc Diner",
+    "cuisine_types": [
+      "Biryani"
+    ],
+    "location": {
+      "address": "0841 Cynthia Station",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "geo": {
+        "lat": 20.9439,
+        "lng": 73.791
+      }
+    },
+    "rating": 3.2,
+    "is_active": "false",
+    "opened_date": "2019-05-06",
+    "contact": {
+      "phone": "391.564.4101x4971",
+      "email": "contact@trevino.com"
+    }
+  },
+  {
+    "restaurant_id": "REST0037",
+    "name": "Gallagher-Gregory Eatery",
+    "cuisine_types": [
+      "South Indian"
+    ],
+    "location": {
+      "address": "75932 Powell Pine",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 18.9271,
+        "lng": 73.4502
+      }
+    },
+    "rating": 4.7,
+    "is_active": "Y",
+    "opened_date": "2019-10-10",
+    "contact": {
+      "phone": "688-450-4739",
+      "email": "contact@reyes.com"
+    }
+  },
+  {
+    "restaurant_id": "REST0038",
+    "name": "Powell, Brown and Smith Kitchen",
+    "cuisine_types": [
+      "Continental",
+      "South Indian"
+    ],
+    "location": {
+      "address": "094 Walker Ports",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 11.567,
+        "lng": 80.674
+      }
+    },
+    "rating": 4.0,
+    "is_active": 0,
+    "opened_date": "2024-07-06",
+    "contact": {
+      "phone": "(304)734-6360x83906",
+      "email": "contact@vance-jones.com"
+    }
+  },
+  {
+    "restaurant_id": "R-39",
+    "name": "Quinn, Jones and Burns Cafe",
+    "cuisine_types": [
+      "Bakery"
+    ],
+    "location": {
+      "address": "102 Ryan Extension Apt. 571",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "geo": {
+        "lat": 9.4535,
+        "lng": 84.588
+      }
+    },
+    "rating": 4.2,
+    "is_active": "N",
+    "opened_date": "2019-01-03",
+    "contact": {
+      "phone": "548.345.2345x2549",
+      "email": "contact@anderson-walker.com"
+    }
+  },
+  {
+    "restaurant_id": "R-40",
+    "name": "Rocha, Coleman and Collier Cafe",
+    "cuisine_type": "South Indian",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "rating": 3.0,
+    "is_active": true,
+    "opened_date": "05.01.2020",
+    "phone": "885.370.7074x0289"
+  },
+  {
+    "restaurant_id": "REST0041",
+    "name": "nixon llc eatery",
+    "cuisine_types": [
+      "North Indian"
+    ],
+    "location": {
+      "address": "7323 Kimberly Street Suite 172",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "geo": {
+        "lat": 16.7216,
+        "lng": 79.4029
+      }
+    },
+    "rating": 4.2,
+    "is_active": true,
+    "opened_date": "2025-11-12",
+    "contact": null
+  },
+  {
+    "restaurant_id": "R-42",
+    "name": "Carpenter, Johnson and Conrad Cafe",
+    "cuisine_types": [
+      "Continental"
+    ],
+    "location": {
+      "address": "3813 Middleton Island",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "geo": null
+    },
+    "rating": 3.5,
+    "is_active": "true",
+    "opened_date": "03/06/2024",
+    "contact": {
+      "phone": "+1-851-216-3622",
+      "email": "contact@miller-campos.com"
+    }
+  },
+  {
+    "restaurant_id": "REST0043",
+    "name": "Beard-Summers Cafe",
+    "cuisine_types": [
+      "North Indian"
+    ],
+    "location": {
+      "address": "03671 Pamela Throughway",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": null
+    },
+    "rating": 1.4,
+    "is_active": "Y",
+    "opened_date": "2017-07-07",
+    "contact": {
+      "phone": "430-418-6460x6822",
+      "email": "contact@schmidt.org"
+    }
+  },
+  {
+    "name": "Page and Sons Diner",
+    "cuisine_types": [
+      "Italian"
+    ],
+    "location": {
+      "address": "49318 Tristan Pines",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "geo": null
+    },
+    "rating": 1.6,
+    "is_active": 1,
+    "opened_date": "2021-07-28"
+  },
+  {
+    "restaurant_id": "REST0045",
+    "name": "Winters PLC Kitchen",
+    "cuisine_type": "North Indian",
+    "city": "hYDERABAD",
+    "state": "Telangana",
+    "rating": "1.4",
+    "is_active": "Y",
+    "opened_date": "2022-09-14",
+    "phone": "(343)804-3284x6538"
+  },
+  {
+    "restaurant_id": "21",
+    "name": "Buck LLC Eatery",
+    "cuisine_types": [
+      "Desserts"
+    ],
+    "location": {
+      "address": "0232 May Viaduct",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 17.1278,
+        "lng": 82.9524
+      }
+    },
+    "rating": 1.8,
+    "is_active": "N",
+    "opened_date": "2026-06-25",
+    "contact": {
+      "phone": "(838)943-1167x94329",
+      "email": "contact@nelson.com"
+    }
+  },
+  {
+    "restaurant_id": "REST0026",
+    "name": "Wright LLC Eatery",
+    "cuisine_types": [
+      "Bakery"
+    ],
+    "location": {
+      "address": "490 Rebecca Ridges",
+      "city": "cHENNAI",
+      "state": "Tamil Nadu",
+      "geo": null
+    },
+    "rating": 2.7,
+    "is_active": "Y",
+    "opened_date": "26/08/2020",
+    "contact": {
+      "phone": "270.718.7974",
+      "email": "contact@knight-smith.biz"
+    }
+  },
+  {
+    "restaurant_id": "REST0037",
+    "name": "Gallagher-Gregory Eatery",
+    "cuisine_types": [
+      "South Indian"
+    ],
+    "location": {
+      "address": "75932 Powell Pine",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 18.9271,
+        "lng": 73.4502
+      }
+    },
+    "rating": 4.2,
+    "is_active": "Y",
+    "opened_date": "2019-10-10",
+    "contact": {
+      "phone": "688-450-4739",
+      "email": "contact@reyes.com"
+    }
+  },
+  {
+    "restaurant_id": "REST0038",
+    "name": "Powell, Brown and Smith Kitchen",
+    "cuisine_types": [
+      "Continental",
+      "South Indian"
+    ],
+    "location": {
+      "address": "094 Walker Ports",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "geo": {
+        "lat": 11.567,
+        "lng": 80.674
+      }
+    },
+    "rating": 4.9,
+    "is_active": 0,
+    "opened_date": "2024-07-06",
+    "contact": {
+      "phone": "(304)734-6360x83906",
+      "email": "contact@vance-jones.com"
+    }
+  }
+]
